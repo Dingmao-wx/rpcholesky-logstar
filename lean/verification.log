@@ -1,0 +1,213 @@
+Verification with Lean 4.19.0.
+All 40 project modules rebuilt from source by Lake.
+Dependency repositories match the nine pinned revisions in lake-manifest.json.
+All 6641 upstream Mathlib cache files downloaded and unpacked.
+On Windows, this audit used an ASCII checkout path and Git command-line tools.
+
+ℹ [2240/2280] Built OversamplingMarkedPath
+info: .\.\.\src\OversamplingMarkedPath.lean:99:0: 'RPCholesky.Oversampling.marked_path_expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\src\OversamplingMarkedPath.lean:100:0: 'RPCholesky.Oversampling.normalized_marked_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2241/2280] Built LogarithmicRestart
+info: .\.\.\src\LogarithmicRestart.lean:130:0: 'RPCholesky.LogarithmicRestart.shiftedRatios_sum_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\src\LogarithmicRestart.lean:131:0: 'RPCholesky.LogarithmicRestart.shifted_head_product_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2242/2280] Built ScalarCompletion
+info: .\.\.\src\ScalarCompletion.lean:150:0: 'RPCholesky.coupled_warm_start_constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\src\ScalarCompletion.lean:151:0: 'RPCholesky.reciprocal_gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\src\ScalarCompletion.lean:152:0: 'RPCholesky.reciprocal_cooling_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\src\ScalarCompletion.lean:153:0: 'RPCholesky.six_r_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\src\ScalarCompletion.lean:154:0: 'RPCholesky.relative_trace_of_local_bound_and_drift' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [2243/2280] Built OrderedPrincipalSum
+warning: .\.\.\src\OrderedPrincipalSum.lean:15:8: automatically included section variable(s) unused in theorem '_private.OrderedPrincipalSum.0.RPCholesky.LogarithmicRestart.sum_orthogonal_product':
+  [Fintype β]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype β] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+info: .\.\.\src\OrderedPrincipalSum.lean:66:0: 'RPCholesky.LogarithmicRestart.ordered_principal_sum_diagonalized' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [2244/2280] Built SortedEigenvalueListing
+info: .\.\.\src\SortedEigenvalueListing.lean:50:0: 'RPCholesky.LogarithmicRestart.sorted_eigenvalue_listing' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2245/2280] Built OversamplingMarkedMinor
+info: .\.\.\src\OversamplingMarkedMinor.lean:127:0: 'RPCholesky.Oversampling.block_det_add_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\src\OversamplingMarkedMinor.lean:128:0: 'RPCholesky.Oversampling.marked_minor_schur' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\src\OversamplingMarkedMinor.lean:129:0: 'RPCholesky.Oversampling.ordinary_update_flat_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\src\OversamplingMarkedMinor.lean:130:0: 'RPCholesky.Oversampling.signal_marked_minor' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2246/2280] Built LogarithmicRestartCoefficients
+info: .\.\.\src\LogarithmicRestartCoefficients.lean:115:0: 'RPCholesky.LogarithmicRestart.factorial_mul_elementary_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\src\LogarithmicRestartCoefficients.lean:116:0: 'RPCholesky.LogarithmicRestart.elementary_append_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2247/2280] Built UniformCooling
+info: .\.\.\src\UniformCooling.lean:63:0: 'RPCholesky.relative_trace_after_warm_start' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2248/2280] Built OrderedDiagonalSum
+info: .\.\.\src\OrderedDiagonalSum.lean:92:0: 'RPCholesky.LogarithmicRestart.ordered_diagonal_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2249/2280] Built LogarithmicRestartGeometric
+info: .\.\.\src\LogarithmicRestartGeometric.lean:113:0: 'RPCholesky.LogarithmicRestart.geometricHead_ratio_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\src\LogarithmicRestartGeometric.lean:114:0: 'RPCholesky.LogarithmicRestart.logarithmic_geometric_head' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [2250/2280] Built OversamplingGramPath
+warning: .\.\.\src\OversamplingGramPath.lean:176:0: automatically included section variable(s) unused in theorem 'RPCholesky.Oversampling.GramPath.expectedTrace_nonneg':
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq ι] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+info: .\.\.\src\OversamplingGramPath.lean:202:0: 'RPCholesky.Oversampling.GramPath.gram_is_original_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\src\OversamplingGramPath.lean:203:0: 'RPCholesky.Oversampling.GramPath.unselected_pivot_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\src\OversamplingGramPath.lean:204:0: 'RPCholesky.Oversampling.GramPath.trace_le_predictor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\src\OversamplingGramPath.lean:205:0: 'RPCholesky.Oversampling.GramPath.expectedTrace_ge_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2251/2280] Built OrderedListCoefficient
+info: .\.\.\src\OrderedListCoefficient.lean:72:0: 'RPCholesky.LogarithmicRestart.elementary_eq_subset_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\src\OrderedListCoefficient.lean:73:0: 'RPCholesky.LogarithmicRestart.ordered_diagonal_sum_list' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2252/2280] Built LogarithmicRestartBlock
+info: .\.\.\src\LogarithmicRestartBlock.lean:145:0: 'RPCholesky.LogarithmicRestart.normalized_coefficient_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\src\LogarithmicRestartBlock.lean:146:0: 'RPCholesky.LogarithmicRestart.block_mean_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2253/2280] Built GramTraceDrift
+info: .\.\.\src\GramTraceDrift.lean:60:0: 'RPCholesky.Oversampling.GramPath.trace_advance_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\src\GramTraceDrift.lean:61:0: 'RPCholesky.Oversampling.GramPath.expectedTrace_one_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2254/2280] Built OversamplingGramMarked
+info: .\.\.\src\OversamplingGramMarked.lean:108:0: 'RPCholesky.Oversampling.GramPath.marked_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\src\OversamplingGramMarked.lean:109:0: 'RPCholesky.Oversampling.GramPath.normalized_marked_history' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [2255/2280] Built LogarithmicRestartBarrier
+warning: .\.\.\src\LogarithmicRestartBarrier.lean:99:4: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\src\LogarithmicRestartBarrier.lean:151:31: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\src\LogarithmicRestartBarrier.lean:151:43: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\src\LogarithmicRestartBarrier.lean:166:6: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: .\.\.\src\LogarithmicRestartBarrier.lean:188:22: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+info: .\.\.\src\LogarithmicRestartBarrier.lean:248:0: 'RPCholesky.LogarithmicRestart.single_block_certificate_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: .\.\.\src\LogarithmicRestartBarrier.lean:250:0: 'RPCholesky.LogarithmicRestart.fixed_multiple_certificate_unbounded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [2256/2280] Built LogarithmicRestartIteration
+info: .\.\.\src\LogarithmicRestartIteration.lean:107:0: 'RPCholesky.LogarithmicRestart.blockMeanBound_jensen' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\src\LogarithmicRestartIteration.lean:108:0: 'RPCholesky.LogarithmicRestart.mean_after_logarithmic_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\src\LogarithmicRestartIteration.lean:109:0: 'RPCholesky.LogarithmicRestart.relative_after_tower_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2257/2280] Built SpectralPrincipalSum
+info: .\.\.\src\SpectralPrincipalSum.lean:60:0: 'RPCholesky.LogarithmicRestart.ordered_principal_sum_eigenvalues' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [2258/2280] Built PivotOrthonormalLoss
+info: .\.\.\src\PivotOrthonormalLoss.lean:75:0: 'RPCholesky.Oversampling.GramPath.contraction_bessel' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\src\PivotOrthonormalLoss.lean:76:0: 'RPCholesky.Oversampling.GramPath.orthonormal_loss_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2259/2280] Built OversamplingFlatFeatures
+info: .\.\.\src\OversamplingFlatFeatures.lean:79:0: 'RPCholesky.Oversampling.GramPath.gram_flatRows' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\src\OversamplingFlatFeatures.lean:80:0: 'RPCholesky.Oversampling.GramPath.flatRows_unselected_nonzero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: .\.\.\src\OversamplingFlatFeatures.lean:81:0: 'RPCholesky.Oversampling.GramPath.flatRows_normalized_history' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [2260/2280] Built PivotSpectralRows
+info: .\.\.\src\PivotSpectralRows.lean:65:0: 'RPCholesky.Oversampling.GramPath.gram_mixRows' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\src\PivotSpectralRows.lean:66:0: 'RPCholesky.Oversampling.GramPath.trace_mixRows' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\src\PivotSpectralRows.lean:67:0: 'RPCholesky.Oversampling.GramPath.spectral_mixRows' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2261/2280] Built OversamplingPathLower
+info: .\.\.\src\OversamplingPathLower.lean:139:0: 'RPCholesky.Oversampling.GramPath.flatRows_path_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\src\OversamplingPathLower.lean:141:0: 'RPCholesky.Oversampling.GramPath.expectedTrace_ge_history_family' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [2262/2280] Built PivotSpectralEnvelope
+info: .\.\.\src\PivotSpectralEnvelope.lean:142:0: 'RPCholesky.Oversampling.GramPath.orthogonal_loss_weights' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\src\PivotSpectralEnvelope.lean:143:0: 'RPCholesky.Oversampling.GramPath.weighted_eigenvalues_le_head' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: .\.\.\src\PivotSpectralEnvelope.lean:145:0: 'RPCholesky.Oversampling.GramPath.trace_residual_ge_spectral_complement' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [2263/2280] Built OversamplingScaledTrace
+info: .\.\.\src\OversamplingScaledTrace.lean:197:0: 'RPCholesky.Oversampling.GramPath.scaled_trace_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\src\OversamplingScaledTrace.lean:199:0: 'RPCholesky.Oversampling.GramPath.power_scaled_trace_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\src\OversamplingScaledTrace.lean:201:0: 'RPCholesky.Oversampling.GramPath.exists_common_amplitude' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\src\OversamplingScaledTrace.lean:203:0: 'RPCholesky.Oversampling.GramPath.noiseEnergy_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2264/2280] Built PivotSpectralMonotone
+info: .\.\.\src\PivotSpectralMonotone.lean:74:0: 'RPCholesky.Oversampling.GramPath.contraction_spectral_tail_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [2265/2280] Built OversamplingTraceTransfer
+info: .\.\.\src\OversamplingTraceTransfer.lean:70:0: 'RPCholesky.Oversampling.GramPath.stateTraceProduct_eq_prefix' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: .\.\.\src\OversamplingTraceTransfer.lean:71:0: 'RPCholesky.Oversampling.GramPath.flatRows_stateTraceProduct_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: .\.\.\src\OversamplingTraceTransfer.lean:72:0: 'RPCholesky.Oversampling.GramPath.expectedTrace_ge_marked_family' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [2266/2280] Built PivotTraceProduct
+info: .\.\.\src\PivotTraceProduct.lean:106:0: 'RPCholesky.Oversampling.GramPath.orderedGram_cons_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\src\PivotTraceProduct.lean:107:0: 'RPCholesky.Oversampling.GramPath.orderedGram_det_eq_weighted_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [2267/2280] Built OversamplingFiniteAssembly
+info: .\.\.\src\OversamplingFiniteAssembly.lean:132:0: 'RPCholesky.Oversampling.GramPath.powerScaled_marked_minor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\src\OversamplingFiniteAssembly.lean:133:0: 'RPCholesky.Oversampling.GramPath.exists_expectedTrace_from_predictors' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [2268/2280] Built LogarithmicRestartPath
+info: .\.\.\src\LogarithmicRestartPath.lean:154:0: 'RPCholesky.LogarithmicRestart.clipped_product_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\src\LogarithmicRestartPath.lean:155:0: 'RPCholesky.LogarithmicRestart.histories_subprobability' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\src\LogarithmicRestartPath.lean:156:0: 'RPCholesky.LogarithmicRestart.actual_history_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2269/2280] Built LogarithmicRestartSeed
+info: .\.\.\src\LogarithmicRestartSeed.lean:112:0: 'RPCholesky.LogarithmicRestart.seed_coefficient_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\src\LogarithmicRestartSeed.lean:113:0: 'RPCholesky.LogarithmicRestart.seed_mean_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2270/2280] Built LogarithmicRestartProcess
+info: .\.\.\src\LogarithmicRestartProcess.lean:83:0: 'RPCholesky.LogarithmicRestart.expectedTrace_add_condition' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\src\LogarithmicRestartProcess.lean:84:0: 'RPCholesky.LogarithmicRestart.expectedTrace_block_rec' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\src\LogarithmicRestartProcess.lean:85:0: 'RPCholesky.LogarithmicRestart.spectral_history_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2271/2280] Built LogarithmicRestartSpectralBlock
+info: .\.\.\src\LogarithmicRestartSpectralBlock.lean:111:0: 'RPCholesky.LogarithmicRestart.ordered_tail_lower_on_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\src\LogarithmicRestartSpectralBlock.lean:112:0: 'RPCholesky.LogarithmicRestart.ordered_spectral_history_block' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [2272/2280] Built LogarithmicSpectralDrift
+info: .\.\.\src\LogarithmicSpectralDrift.lean:98:0: 'RPCholesky.LogarithmicRestart.squaredGramRows_eq_spectral' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\src\LogarithmicSpectralDrift.lean:99:0: 'RPCholesky.LogarithmicRestart.spectral_tangent_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [2273/2280] Built LogarithmicRestartNormalized
+warning: .\.\.\src\LogarithmicRestartNormalized.lean:83:0: automatically included section variable(s) unused in theorem 'RPCholesky.LogarithmicRestart.actual_expected_trace_antitone':
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq ι] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+info: .\.\.\src\LogarithmicRestartNormalized.lean:137:0: 'RPCholesky.LogarithmicRestart.ordered_spectral_seed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\src\LogarithmicRestartNormalized.lean:138:0: 'RPCholesky.LogarithmicRestart.mean_drift_of_spectral_tails' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2274/2280] Built LogarithmicRestartRelative
+info: .\.\.\src\LogarithmicRestartRelative.lean:115:0: 'RPCholesky.LogarithmicRestart.original_rpcholesky_relative_unit_tail' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+⚠ [2275/2280] Built LogarithmicRestartScale
+warning: .\.\.\src\LogarithmicRestartScale.lean:24:0: automatically included section variable(s) unused in theorem 'RPCholesky.LogarithmicRestart.trace_scale':
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq ι] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+info: .\.\.\src\LogarithmicRestartScale.lean:44:0: 'RPCholesky.LogarithmicRestart.expectedTrace_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [2276/2280] Built LogarithmicRestartZero
+warning: .\.\.\src\LogarithmicRestartZero.lean:14:8: automatically included section variable(s) unused in theorem '_private.LogarithmicRestartZero.0.RPCholesky.LogarithmicRestart.expectedTrace_eq_zero_of_minors':
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq ι] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+info: .\.\.\src\LogarithmicRestartZero.lean:72:0: 'RPCholesky.LogarithmicRestart.exact_if_spectral_tail_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2277/2280] Built LogarithmicRestartGeneral
+info: .\.\.\src\LogarithmicRestartGeneral.lean:100:0: 'RPCholesky.LogarithmicRestart.original_rpcholesky_relative_spectral_tail' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [2278/2280] Built LogarithmicRestartMatrix
+info: .\.\.\src\LogarithmicRestartMatrix.lean:114:0: 'RPCholesky.LogarithmicRestart.original_rpcholesky_log_star_psd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+⚠ [2279/2280] Built DiagonalTraceMoment
+warning: .\.\.\src\DiagonalTraceMoment.lean:177:0: automatically included section variable(s) unused in theorem 'RPCholesky.LogarithmicRestart.matrixTraceMoment_one':
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq ι] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+info: .\.\.\src\DiagonalTraceMoment.lean:198:0: 'RPCholesky.LogarithmicRestart.matrixTraceMoment_diagonal_le_choose' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: .\.\.\src\DiagonalTraceMoment.lean:199:0: 'RPCholesky.LogarithmicRestart.matrixTraceMoment_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully.
+PASS: clean release build with network-fetched dependencies and cache.
