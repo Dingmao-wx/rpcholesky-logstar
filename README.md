@@ -1,19 +1,9 @@
-# A Log-Star Pivot Bound for Randomly Pivoted Cholesky
+# Optimal Pivot Complexity of Randomly Pivoted Cholesky
 
-[Paper](paper/main.pdf)
+The paper proves that the original algorithm reaches a `1 + ε` relative expected trace error in `O(r/ε)` pivots for any positive semidefinite matrix.
 
-## Lean proofs
+- [Paper](paper/main.pdf)
+- [Lean project](lean/README.md)
+- [Earlier log-star version](https://github.com/Dingmao-wx/rpcholesky-logstar/tree/a3020eb9df4beb16c16daf3fe992ea572d998823)
 
-- [Main pivot bound](lean/src/LogarithmicRestartMatrix.lean)
-- [Single-block estimate](lean/src/LogarithmicRestartBarrier.lean)
-- [Diagonal trace moment](lean/src/DiagonalTraceMoment.lean)
-
-Install [Elan](https://github.com/leanprover/elan). On Windows, use Git Bash and an ASCII-only checkout path.
-
-```sh
-cd lean
-lake exe cache get
-lake build
-```
-
-[Verification log](lean/verification.log)
+The Lean project checks finite counting lemmas and discrete trace bounds. The probabilistic starting estimate is proved in the paper, and its formalization remains open.

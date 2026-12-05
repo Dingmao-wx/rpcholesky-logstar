@@ -111,6 +111,6 @@
       "configFile": "lakefile.lean"
     }
   ],
-  "name": "rpcholesky_logstar",
+  "name": "rpcholesky_optimal",
   "lakeDir": ".lake"
 }
