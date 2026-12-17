@@ -12,6 +12,7 @@ open scoped BigOperators
 
 variable {α β K : Type*} [Fintype α] [Fintype β] [DecidableEq β] [CommRing K]
 
+omit [Fintype β] in
 private theorem sum_orthogonal_product {k : ℕ} (U : Matrix α β K) (V : Matrix β α K)
     (hUV : ∀ a b, ∑ j, V a j*U j b = if a=b then 1 else 0) (d : β → K)
     (q : Fin k → β) (s : Equiv.Perm (Fin k)) :

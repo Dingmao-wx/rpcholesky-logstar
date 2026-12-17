@@ -1,9 +1,9 @@
 # Optimal Pivot Complexity of Randomly Pivoted Cholesky
 
-The paper proves that the original algorithm reaches a `1 + ε` relative expected trace error in `O(r/ε)` pivots for any positive semidefinite matrix.
+For every positive semidefinite matrix, the original diagonal sampling rule achieves a relative expected trace error of at most `1 + ε` in `O(r/ε)` pivots.
 
 - [Paper](paper/main.pdf)
-- [Lean project](lean/README.md)
-- [Earlier log-star version](https://github.com/Dingmao-wx/rpcholesky-logstar/tree/a3020eb9df4beb16c16daf3fe992ea572d998823)
+- [Lean proofs and build instructions](lean/README.md)
+- [Earlier log-star bound](https://github.com/Dingmao-wx/rpcholesky-logstar/tree/a3020eb9df4beb16c16daf3fe992ea572d998823)
 
-The Lean project checks finite counting lemmas and discrete trace bounds. The probabilistic starting estimate is proved in the paper, and its formalization remains open.
+Lean checks the discrete proof starting from equation (3.1). The probability estimate in (3.1) is proved in the paper.

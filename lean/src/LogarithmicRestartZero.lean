@@ -11,6 +11,7 @@ open scoped Matrix BigOperators InnerProductSpace
 variable {𝕜 V ι : Type*} [RCLike 𝕜] [NormedAddCommGroup V] [InnerProductSpace 𝕜 V]
   [Fintype ι] [DecidableEq ι]
 
+omit [DecidableEq ι] in
 private theorem expectedTrace_eq_zero_of_minors (f : ι → V) (r : ℕ)
     (hm : ∀ p : Fin (r+1) → ι, (orderedGram (𝕜 := 𝕜) f p).det = 0) :
     expectedTrace (𝕜 := 𝕜) f r = 0 := by

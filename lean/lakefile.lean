@@ -12,4 +12,5 @@ lean_lib RPCholeskyProof where
   roots := #[`DoubleProjectionWindowScalar,
     `DoubleProjectionFinite,
     `OptimalRPCholeskyColdMoment,
-    `OptimalRPCholeskyWarmStart]
+    `OptimalRPCholeskyWarmStart,
+    `OptimalRPCholeskyExceptional]

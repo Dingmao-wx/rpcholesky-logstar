@@ -39,7 +39,7 @@ theorem matrixExpectedTrace_gram (f : ι → V) (k : ℕ) :
     rw [← InnerProductSpace.norm_sq_eq_re_inner]
 
 omit [DecidableEq ι] in
-private theorem gram_of_psd (A : Matrix ι ι 𝕜) (hA : A.PosSemidef) :
+theorem gram_of_psd (A : Matrix ι ι 𝕜) (hA : A.PosSemidef) :
     ∃ f : ι → EuclideanSpace 𝕜 ι, gram f = A := by
   obtain ⟨B, hB⟩ := Matrix.posSemidef_iff_eq_transpose_mul_self.mp hA
   let f (j : ι) : EuclideanSpace 𝕜 ι := (WithLp.equiv 2 (ι → 𝕜)).symm fun i => B i j

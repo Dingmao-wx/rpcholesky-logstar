@@ -21,11 +21,13 @@ private theorem reject_scale (c : 𝕜) (hc : c ≠ 0) (p x : V) :
   simp only [← RCLike.star_def, mul_div_assoc, hratio]
   ring_nf
 
+omit [DecidableEq ι] in
 theorem trace_scale (c : 𝕜) (f : ι → V) :
     trace (fun i => c • f i) = ‖c‖^2 * trace f := by
   unfold trace
   simp only [norm_smul, mul_pow, mul_sum]
 
+omit [DecidableEq ι] in
 theorem expectedTrace_scale (c : 𝕜) (hc : c ≠ 0) (f : ι → V) (k : ℕ) :
     expectedTrace (𝕜 := 𝕜) (fun i => c • f i) k = ‖c‖^2 * expectedTrace (𝕜 := 𝕜) f k := by
   induction k generalizing f with

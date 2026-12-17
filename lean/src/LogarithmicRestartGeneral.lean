@@ -33,17 +33,18 @@ private theorem tail_le_scaled (f : ι → V) (c : 𝕜) (r : ℕ)
   exact spectral_tail_le_of_norm_bound f L ‖c‖ (fun v => (norm_smul c v).le)
     hf hg S D hcard hu hdi hdo
 
-theorem original_rpcholesky_relative_spectral_tail (f : ι → V) (r : ℕ) (hr : 0 < r)
+theorem relative_from_unit_bound (f : ι → V) (r : ℕ)
     (xs : List ℝ) (e : Fin xs.length ≃ ι)
     (he : ∀ j, xs.get j = (gram_isHermitian (𝕜 := 𝕜) f).eigenvalues (e j))
     (horder : Antitone xs.get)
-    {ε : ℝ} (hε : 0 < ε) (n s : ℕ) (hn : (r:ℝ) ≤ expTower n)
-    (hs : 48*(r:ℝ)/ε ≤ (s:ℝ)) :
-    expectedTrace (𝕜 := 𝕜) f (min (Fintype.card ι) (2*r*(1+n)+s)) ≤
-      (1+ε)*(xs.drop r).sum := by
+    {ε : ℝ} (hε : 0 < ε) (K : ℕ) (hrk : r ≤ K)
+    (unit_bound : ∀ (g : ι → V) (ys : List ℝ) (e' : Fin ys.length ≃ ι),
+      (∀ j, ys.get j = (gram_isHermitian (𝕜 := 𝕜) g).eigenvalues (e' j)) →
+      Antitone ys.get → (ys.drop r).sum = 1 →
+      expectedTrace (𝕜 := 𝕜) g (min (Fintype.card ι) K) ≤ 1+ε) :
+    expectedTrace (𝕜 := 𝕜) f (min (Fintype.card ι) K) ≤ (1+ε)*(xs.drop r).sum := by
   let h := gram_isHermitian (𝕜 := 𝕜) f
   let τ := (xs.drop r).sum
-  let K := 2*r*(1+n)+s
   have hx := spectral_listing_nonneg f h xs e he
   have ht : 0 ≤ τ := List.sum_nonneg fun x hxmem => hx x (List.mem_of_mem_drop hxmem)
   change expectedTrace (𝕜 := 𝕜) f (min (Fintype.card ι) K) ≤ (1+ε)*τ
@@ -56,9 +57,6 @@ theorem original_rpcholesky_relative_spectral_tail (f : ι → V) (r : ℕ) (hr 
   rw [min_eq_right (Nat.le_of_not_ge hcap)]
   rcases ht.eq_or_lt with ht0 | htpos
   · have hz := exact_if_spectral_tail_zero f r xs e he ht0.symm
-    have hrk : r ≤ K := by
-      dsimp only [K]
-      nlinarith
     exact (hmono hrk).trans (by rw [hz, ← ht0, mul_zero])
   have hlen : r < xs.length := by
     by_contra! hh
@@ -90,10 +88,29 @@ theorem original_rpcholesky_relative_spectral_tail (f : ι → V) (r : ℕ) (hr 
   have hunit : (ys.drop r).sum = 1 := le_antisymm hs₁ (by
     rw [hrev, ← mul_one τ] at hs₂
     exact (mul_le_mul_left htpos).mp (by simpa only [mul_one] using hs₂))
-  have hh := original_rpcholesky_relative_unit_tail g r hr ys e' he' horder' hunit hε n s hn hs
+  have hh := unit_bound g ys e' he' horder' hunit
+  rw [min_eq_right (Nat.le_of_not_ge hcap)] at hh
   change expectedTrace (𝕜 := 𝕜) (fun i => c • f i) K ≤ 1+ε at hh
   rw [expectedTrace_scale c hc, hnrm, inv_pow, hd2, inv_mul_eq_div] at hh
   exact (div_le_iff₀ htpos).mp hh
+
+theorem original_rpcholesky_relative_spectral_tail (f : ι → V) (r : ℕ) (hr : 0 < r)
+    (xs : List ℝ) (e : Fin xs.length ≃ ι)
+    (he : ∀ j, xs.get j = (gram_isHermitian (𝕜 := 𝕜) f).eigenvalues (e j))
+    (horder : Antitone xs.get)
+    {ε : ℝ} (hε : 0 < ε) (n s : ℕ) (hn : (r:ℝ) ≤ expTower n)
+    (hs : 48*(r:ℝ)/ε ≤ (s:ℝ)) :
+    expectedTrace (𝕜 := 𝕜) f (min (Fintype.card ι) (2*r*(1+n)+s)) ≤
+      (1+ε)*(xs.drop r).sum := by
+  apply relative_from_unit_bound f r xs e he horder hε _ (by nlinarith)
+  intro g ys e' he' ho' hu
+  by_cases hcap : Fintype.card ι ≤ 2*r*(1+n)+s
+  · have hcy : ys.length = Fintype.card ι := by simpa using Fintype.card_congr e'
+    rw [min_eq_left hcap, exact_if_spectral_tail_zero g (Fintype.card ι) ys e' he'
+      (by rw [← hcy]; simp)]
+    positivity
+  rw [min_eq_right (Nat.le_of_not_ge hcap)]
+  exact original_rpcholesky_relative_unit_tail g r hr ys e' he' ho' hu hε n s hn hs
 
 end RPCholesky.LogarithmicRestart
 

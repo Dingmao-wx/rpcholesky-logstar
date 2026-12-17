@@ -80,6 +80,7 @@ theorem ordered_spectral_seed (f : ι → V) (r : ℕ) (hr : 0<r)
   rw [expectedTrace_eq_history_sum]
   simpa only [T, w, hlast] using hh
 
+omit [DecidableEq ι] in
 theorem actual_expected_trace_antitone (f : ι → V) :
     Antitone (expectedTrace (𝕜 := 𝕜) f) := by
   apply antitone_nat_of_succ_le

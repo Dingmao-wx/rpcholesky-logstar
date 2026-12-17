@@ -173,6 +173,7 @@ noncomputable def expectedTrace : (ι → V) → ℕ → ℝ
   | f, 0 => trace f
   | f, k+1 => ∑ j, (‖f j‖^2/trace f)*expectedTrace (advance (𝕜 := 𝕜) f j) k
 
+omit [DecidableEq ι] in
 theorem expectedTrace_nonneg (f : ι → V) (k : ℕ) : 0≤expectedTrace (𝕜 := 𝕜) f k := by
   induction k generalizing f with
   | zero => exact trace_nonneg _
@@ -185,6 +186,7 @@ noncomputable def pathProbability : (ι → V) → List ι → ℝ
   | _, [] => 1
   | f, j::rest => (‖f j‖^2/trace f)*pathProbability (advance (𝕜 := 𝕜) f j) rest
 
+omit [DecidableEq ι] in
 theorem expectedTrace_ge_path (f : ι → V) (path : List ι) :
     pathProbability (𝕜 := 𝕜) f path*trace (residual (𝕜 := 𝕜) f path)≤expectedTrace (𝕜 := 𝕜) f path.length := by
   induction path generalizing f with
